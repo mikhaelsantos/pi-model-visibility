@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "santos.model-visibility",
+	"version": "0.1.0",
+	"title": "Model visibility",
+	"description": "Choose which models appear in the model drop-down lists, with a checkbox per model and shortcuts such as Latest."
+}
